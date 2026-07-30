@@ -26,4 +26,6 @@ CTestTestfile.cmake
 
 # Local build artifacts
 build_m7/
+build_esp32c6/
+ports/risc-v32/gnu/example_build/esp32c6/build/
 .codex
